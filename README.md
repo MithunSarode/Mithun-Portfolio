@@ -23,7 +23,7 @@ Hi 👋 I'm **Mithun Raj S N**, a passionate **Full Stack Java Developer** focus
 
 ## 🌐 Live Preview
 
-👉 **(Add your deployed link here)**
+👉 **(https://mithunrajsn-portfolio.lovable.app)**
 
 ---
 
