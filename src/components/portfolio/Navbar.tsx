@@ -29,7 +29,7 @@ const Navbar = () => {
     >
       <div className="container mx-auto flex items-center justify-between py-4">
         <a href="#hero" className="text-lg font-bold gradient-text">
-          Mithun Raj S N
+          &nbsp;
         </a>
 
         {/* Desktop */}
