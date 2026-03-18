@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react";
 import { Menu, X, Download } from "lucide-react";
-import tapLogo from "@/assets/tap-logo.png";
 
 const RESUME_URL = "https://drive.google.com/file/d/1y3lZLmrWGI6gxVw4XFeZB3mW_UL0QHYL/view?usp=drive_link";
 
@@ -29,8 +28,8 @@ const Navbar = () => {
       }`}
     >
       <div className="container mx-auto flex items-center justify-between py-4">
-        <a href="#hero" className="flex items-center">
-          <img src={tapLogo} alt="TAP Academy" className="h-8 md:h-10" />
+        <a href="#hero" className="text-lg font-bold gradient-text">
+          Mithun Raj S N
         </a>
 
         {/* Desktop */}
