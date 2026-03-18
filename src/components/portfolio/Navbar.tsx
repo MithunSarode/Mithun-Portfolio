@@ -28,8 +28,8 @@ const Navbar = () => {
       }`}
     >
       <div className="container mx-auto flex items-center justify-between py-4">
-        <a href="#hero" className="flex items-center">
-          <img src={tapLogo} alt="TAP Academy" className="h-8 md:h-10" />
+        <a href="#hero" className="text-lg font-bold gradient-text">
+          Mithun Raj S N
         </a>
 
         {/* Desktop */}
