@@ -5,7 +5,7 @@
 <p align="center">
 
 <img src="https://img.shields.io/badge/Status-Live-success?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Frontend-React-blue?style=for-the-badge&logo=react" />
+<img src="https://img.shields.io/badge/Frontend-HTML-blue?style=for-the-badge&logo=html" />
 <img src="https://img.shields.io/badge/TypeScript-Yes-blue?style=for-the-badge&logo=typescript" />
 <img src="https://img.shields.io/badge/TailwindCSS-Styled-38B2AC?style=for-the-badge&logo=tailwindcss" />
 
